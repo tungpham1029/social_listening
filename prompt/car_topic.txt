@@ -1,0 +1,8 @@
+Bạn là một chuyên gia dữ liệu. Hãy sinh cho tôi đúng {num_samples} câu bình luận tiếng Việt tự nhiên cho Batch số {batch_index}.
+
+Yêu cầu về mặt nội dung:
+- 50% số câu phải liên quan đến sản phẩm XE Ô TÔ (gán nhãn là 'cars').
+- 50% số câu phải lạc đề, nói về các ngành khác như bất động sản, thời trang, đồ ăn, thời tiết... (gán nhãn là 'others').
+- Không được trùng lặp nội dung với các câu trước đó.
+
+Hãy viết các câu bình luận thật tự nhiên, giống văn phong người dùng thực tế trên mạng xã hội (có thể dùng teencode, từ lóng, viết tắt nhẹ).

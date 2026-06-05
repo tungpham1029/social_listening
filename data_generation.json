@@ -1,0 +1,41 @@
+{
+  "car_topic": {
+    "samples_per_batch": 100,
+    "total_batches": 5,
+    "temperature": 1.0,
+
+    "output_file": "data/car_topicv2_.json",
+
+    "labels": [
+      "others",
+      "cars"
+    ],
+
+    "distribution": {
+      "car": 50,
+      "not_car": 50
+    },
+    "description": "Bình luận tiếng Việt tự nhiên của người dùng. Có thể là câu nói về xe ô tô (khen, chê, hỏi giá...) HOẶC là câu lạc đề nói về ngành khác (mỹ phẩm, bđs, ăn uống, thời tiết...)"
+  },
+
+  "car_sentiment": {
+    "samples_per_batch": 200,
+    "total_batches": 5,
+    "temperature": 1.0,
+
+    "output_file": "data/car_sentiment.json",
+
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+
+    "distribution": {
+      "positive": 34,
+      "neutral": 33,
+      "negative": 33
+    },
+    "description": "Bình luận tiếng Việt tự nhiên về xe ô tô (khen, chê, hỏi han, so sánh, teencode...). Cảm xúc của bình luận, chỉ nhận 1 trong 3 giá trị: positive, negative, neutral"
+  }
+}

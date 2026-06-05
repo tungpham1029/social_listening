@@ -1,0 +1,10 @@
+Hãy đóng vai là một chuyên gia dữ liệu. Sinh cho tôi đúng {num_samples} bình luận tiếng Việt khác nhau về sản phẩm xe ô tô.
+Yêu cầu dữ liệu của Batch {batch_index} này:
+- Phải cực kỳ đa dạng, phản ánh thực tế đời sống: văn phong diễn đàn (Otofun, Tinh tế), mạng xã hội, có từ lóng, teencode, viết tắt.
+- Phân phối nhãn phải ngẫu nhiên và tương đối cân bằng giữa các sắc thái:
+  + Khen ngợi (vận hành, thiết kế, công nghệ) -> positive
+  + Chê bai, phàn nàn (lỗi vặt, hao xăng, dịch vụ kém, giá đắt) -> negative
+  + Trung tính (hỏi giá, so sánh thông số, thảo luận chung) -> neutral
+- Không được trùng lặp nội dung với các câu trước đó.
+
+Hãy viết các câu bình luận thật tự nhiên, giống văn phong người dùng thực tế trên mạng xã hội (có thể dùng teencode, từ lóng, viết tắt nhẹ).
